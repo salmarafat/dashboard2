@@ -9,7 +9,7 @@ st.title("💣 Sales & Marketing Intelligence Dashboard")
 # ======================
 # DATA (Embedded)
 # ======================
-df = pd.read_excel(r'C:\Users\Rana\Downloads\01KP0QV49HDWJ95AFDJB4TGREB (1).xlsx')
+df = pd.read_excel(r'01KP0QV49HDWJ95AFDJB4TGREB (1).xlsx')
 
 
 
